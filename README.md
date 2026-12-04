@@ -1,16 +1,29 @@
-## Hi there 👋
+# Sakshi Pandey
 
-<!--
-**sakshipandey8477-ui/sakshipandey8477-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BCA Computer Science Student | Aspiring Full Stack Developer
 
-Here are some ideas to get you started:
+I am a Computer Science student with an interest in web development and software engineering. I am focused on developing practical programming skills and building responsive, user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- **Frontend:** HTML, CSS, JavaScript
+- **Programming:** Python, C#
+- **Backend:** ASP.NET
+- **Tools:** Git, GitHub
+
+### Areas of Interest
+
+- Full Stack Web Development
+- Software Development
+- AI-Assisted Development
+
+### Professional Development
+
+- Strengthening programming and problem-solving skills.
+- Developing practical web applications.
+- Learning modern frontend and backend technologies.
+- Exploring AI-assisted software development workflows.
+
+### GitHub
+
+[GitHub Profile](https://github.com/sakshipandey8477-ui)
